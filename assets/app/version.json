@@ -1,13 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "1.6.4",
+  "versionCode": 22,
+  "versionName": "2.0.1",
   "minVersionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-1.6.4.apk",
-  "sha256": "4506b4f1ab5636a49b5837d1a317a9db368d17e040bb15ffcfb279a48ae280c0",
-  "sizeBytes": 7876546,
-  "releasedAt": "2026-11-08",
+  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.1.apk",
+  "sha256": "b279e2a99b82ed981450c94383ab1354c0d9af6761c44447781585ca927551c4",
+  "sizeBytes": 9874868,
+  "releasedAt": "2026-12-26",
   "notes": {
-    "en": "Official Spider Vault v1.6.4 release: Keplr-parity recovery center, AMM liquidity visualizer, native biometric unlock, Cosmos SDK v0.50 & CometBFT v0.38 consensus synchronization.",
-    "it": "Rilascio ufficiale Spider Vault v1.6.4: centro di recupero stile Keplr, visualizzatore liquidità AMM, sblocco biometrico nativo, sincronizzazione consenso Cosmos SDK v0.50 e CometBFT v0.38."
+    "en": "Spider Vault v2.0.1: Full v2 multichain engine (Bitcoin SegWit/Electrum, EVM EIP-1559/191/712, dYdX, THORChain, Skip Go, Noble Earn, 6 languages, Dark/Light/Auto) with native Fingerprint Unlock and built-in QR scanner.",
+    "it": "Spider Vault v2.0.1: motore completo v2 multichain (Bitcoin SegWit/Electrum, EVM EIP-1559/191/712, dYdX, THORChain, Skip Go, Noble Earn, 6 lingue, Dark/Light/Auto) con sblocco impronta digitale nativo e scanner QR integrato."
   }
 }

@@ -13,7 +13,7 @@ Every private key and recovery phrase is generated, encrypted, and signed **stri
 | **Google Chrome** (Brave, Arc, Vivaldi, Opera) | `v2.0.0` | **Published** | [Chrome Web Store](https://chromewebstore.google.com/detail/spider-vault/jfhaclclifggggclkpeakpgddohpdbmm) |
 | **Mozilla Firefox** (Desktop & Android) | `v2.0.2` | **Published** | [Firefox Add-ons (EN)](https://addons.mozilla.org/en-US/firefox/addon/spider_vault/) · [FR](https://addons.mozilla.org/fr/firefox/addon/spider_vault/) |
 | **Microsoft Edge** | `v2.0.0` | **In Review** | Store ID `0RDCKBVGDL9G` · URL published upon approval |
-| **Android APK** | `v1.6.4` (Code 21) | **Beta (Not Latest)** | [Spider-Vault-1.6.4.apk](assets/downloads/Spider-Vault-1.6.4.apk) · Google Play link coming soon |
+| **Android APK** | `v2.0.1` (Code 22) | **Beta (Direct APK)** | [Spider-Vault-2.0.1.apk](assets/downloads/Spider-Vault-2.0.1.apk) · Google Play link coming soon |
 
 ---
 
@@ -128,14 +128,16 @@ PQIDAQAB
 
 ---
 
-## Android APK — Beta (`v1.6.4` / Version Code 21)
+## Android APK — Beta (`v2.0.1` / Version Code 22)
 
-> **Note:** This APK is an **earlier beta build (not the latest `v2.x` version)** and is **not yet available on Google Play Store**. The official Google Play Store link will be published here once the final release is live.
+> **Note:** Direct Android APK build (**not yet available on Google Play Store**). The official Google Play Store link will be published here once the final listing is live. Signed with the same official release keystore, so it updates cleanly over `v1.6.4` without losing data.
 
-- **Direct Download (Beta v1.6.4):** [Spider-Vault-1.6.4.apk](assets/downloads/Spider-Vault-1.6.4.apk)
-- **SHA-256:** `4506b4f1ab5636a49b5837d1a317a9db368d17e040bb15ffcfb279a48ae280c0`
-- **File Size:** 7.87 MB (7,876,546 bytes)
+- **Direct Download (v2.0.1):** [Spider-Vault-2.0.1.apk](assets/downloads/Spider-Vault-2.0.1.apk)
+- **Direct Download (Latest):** [Spider-Vault.apk](assets/downloads/Spider-Vault.apk)
+- **SHA-256:** `b279e2a99b82ed981450c94383ab1354c0d9af6761c44447781585ca927551c4`
+- **File Size:** 9.42 MB (9,874,868 bytes)
 - **Auto-Update Endpoint:** [`assets/app/version.json`](assets/app/version.json)
+- **Previous Beta (v1.6.4):** [Spider-Vault-1.6.4.apk](assets/downloads/Spider-Vault-1.6.4.apk)
 - **Google Play Store:** *Final link will be added once published.*
 
 ---
