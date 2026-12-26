@@ -1,13 +1,17 @@
 {
-  "versionCode": 22,
-  "versionName": "2.0.1",
+  "versionCode": 23,
+  "versionName": "2.0.2",
   "minVersionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.1.apk",
-  "sha256": "b279e2a99b82ed981450c94383ab1354c0d9af6761c44447781585ca927551c4",
-  "sizeBytes": 9874868,
+  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.2.apk",
+  "sha256": "20306176ebbf2f7a44ab0ff4019df081c1bb82a2615106e7c846aa5f6c634ada",
+  "sizeBytes": 10172011,
   "releasedAt": "2026-12-26",
   "notes": {
-    "en": "Spider Vault v2.0.1: Full v2 multichain engine (Bitcoin SegWit/Electrum, EVM EIP-1559/191/712, dYdX, THORChain, Skip Go, Noble Earn, 6 languages, Dark/Light/Auto) with native Fingerprint Unlock and built-in QR scanner.",
-    "it": "Spider Vault v2.0.1: motore completo v2 multichain (Bitcoin SegWit/Electrum, EVM EIP-1559/191/712, dYdX, THORChain, Skip Go, Noble Earn, 6 lingue, Dark/Light/Auto) con sblocco impronta digitale nativo e scanner QR integrato."
+    "en": "Spider Vault v2.0.2: New official Spider Vault launcher icon, multilingual update modal (EN/IT/FR/ES/KO/ZH), and critical boot fix resolving the stuck loading screen after updating from v1.6.4.",
+    "it": "Spider Vault v2.0.2: nuova icona ufficiale Spider Vault, avviso di aggiornamento multilingua (EN/IT/FR/ES/KO/ZH) e fix critico all'avvio che risolve la schermata bloccata su Loading.",
+    "fr": "Spider Vault v2.0.2 : nouvelle icône officielle Spider Vault, fenêtre de mise à jour multilingue (EN/IT/FR/ES/KO/ZH) et correctif critique résolvant l'écran bloqué sur le chargement.",
+    "es": "Spider Vault v2.0.2: nuevo icono oficial de Spider Vault, ventana de actualización multilingüe (EN/IT/FR/ES/KO/ZH) y corrección crítica que resuelve la pantalla de carga bloqueada.",
+    "ko": "Spider Vault v2.0.2: 새로운 공식 Spider Vault 앱 아이콘, 다국어 업데이트 안내(EN/IT/FR/ES/KO/ZH) 및 업데이트 후 로딩 화면 멈춤 문제 수정.",
+    "zh": "Spider Vault v2.0.2：全新官方 Spider Vault 应用图标、多语言更新弹窗（EN/IT/FR/ES/KO/ZH），以及修复更新后卡在加载界面的关键问题。"
   }
 }
