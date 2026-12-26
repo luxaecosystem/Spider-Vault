@@ -29,6 +29,12 @@ Every private key and recovery phrase is generated, encrypted, and signed **stri
 |---|---|
 | ![Spider Vault Platforms](assets/screenshots/04-sovereign-vault-platforms.jpg) | ![All Your Accounts](assets/screenshots/05-all-your-accounts.jpg) |
 
+### Full-Page Desktop Onboarding (`register.html`)
+
+| Multichain Gateway | Create or Google Drive Backup | Import (12 / 24 Words & Private Key) |
+|---|---|---|
+| ![Your Multichain Gateway](assets/screenshots/06-onboarding-gateway.jpg) | ![Welcome to Spider Vault — Create or Google](assets/screenshots/07-onboarding-create-google.jpg) | ![Import Existing Wallet](assets/screenshots/08-onboarding-import-phrase.jpg) |
+
 ---
 
 ## Supported Networks & Tokens
