@@ -1,17 +1,17 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.4",
+  "versionCode": 26,
+  "versionName": "2.0.5",
   "minVersionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.4.apk",
-  "sha256": "0416aefdb10472edc51605ffdda698f59f6baf6a36824beadbbbdd74d6279559",
-  "sizeBytes": 10172507,
+  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.5.apk",
+  "sha256": "efe811b68ef05b32f64bd11b30466b943d8c78e343e29369e05e5c1b997cc819",
+  "sizeBytes": 10171743,
   "releasedAt": "2026-12-27",
   "notes": {
-    "en": "Spider Vault v2.0.4: Faster single-seed BIP-39 mnemonic derivation, clear error reporting & timeout guard during wallet import, and EVM/Bitcoin address persistence.",
-    "it": "Spider Vault v2.0.4: derivazione BIP-39 single-seed molto più veloce, gestione errori e timeout chiari durante l'importazione della frase di recupero e salvataggio degli indirizzi EVM/Bitcoin.",
-    "fr": "Spider Vault v2.0.4 : dérivation BIP-39 à graine unique plus rapide, gestion claire des erreurs et du délai d'attente lors de l'importation de la phrase de récupération et sauvegarde des adresses EVM/Bitcoin.",
-    "es": "Spider Vault v2.0.4: derivación BIP-39 de semilla única más rápida, control claro de errores y tiempo de espera al importar la frase de recuperación y guardado de direcciones EVM/Bitcoin.",
-    "ko": "Spider Vault v2.0.4: 단일 시드 BIP-39 파생 최적화로 복구 구문 가져오기 속도 향상, 오류 및 시간 초과 안내 강화, EVM/비트코인 주소 저장 개선.",
-    "zh": "Spider Vault v2.0.4：优化为单种子 BIP-39 派生以大幅提升助记词导入速度，完善错误提示与超时保护，并持久化保存 EVM/比特币地址。"
+    "en": "Spider Vault v2.0.5: Working native Fingerprint Unlock with Android Keystore sync and dedicated enable/disable toggle in Settings → Security & Privacy. Removed desktop-only Side Panel options on Android.",
+    "it": "Spider Vault v2.0.5: sblocco con impronta digitale pienamente funzionante (Android Keystore) con toggle dedicato in Impostazioni → Security & Privacy. Rimosse le opzioni Side Panel riservate all'estensione desktop.",
+    "fr": "Spider Vault v2.0.5 : déverrouillage par empreinte digitale fonctionnel (Android Keystore) avec interrupteur dédié dans Paramètres → Security & Privacy. Options Side Panel supprimées sur Android.",
+    "es": "Spider Vault v2.0.5: desbloqueo por huella digital funcional (Android Keystore) con interruptor dedicado en Ajustes → Security & Privacy. Opciones Side Panel eliminadas en Android.",
+    "ko": "Spider Vault v2.0.5: Android Keystore 기반 지문 잠금 해제 정상 작동 및 설정 → Security & Privacy 전용 켜기/끄기 토글 추가. Android에서 불필요한 Side Panel 옵션 제거.",
+    "zh": "Spider Vault v2.0.5：修复安卓指纹解锁（Android Keystore 同步），在设置 → Security & Privacy 中新增指纹开关，并移除仅限桌面扩展的 Side Panel 选项。"
   }
 }
