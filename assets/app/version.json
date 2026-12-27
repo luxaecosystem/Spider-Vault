@@ -1,17 +1,17 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0.2",
+  "versionCode": 24,
+  "versionName": "2.0.3",
   "minVersionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.2.apk",
-  "sha256": "20306176ebbf2f7a44ab0ff4019df081c1bb82a2615106e7c846aa5f6c634ada",
-  "sizeBytes": 10172011,
-  "releasedAt": "2026-12-26",
+  "apkUrl": "https://raw.githubusercontent.com/luxaecosystem/Spider-Vault/main/assets/downloads/Spider-Vault-2.0.3.apk",
+  "sha256": "2296bdeb6e72e0b2e16b41c7bb9cbdaa3edcb1ebcce399ef069ef54f01569628",
+  "sizeBytes": 10172015,
+  "releasedAt": "2026-12-27",
   "notes": {
-    "en": "Spider Vault v2.0.2: New official Spider Vault launcher icon, multilingual update modal (EN/IT/FR/ES/KO/ZH), and critical boot fix resolving the stuck loading screen after updating from v1.6.4.",
-    "it": "Spider Vault v2.0.2: nuova icona ufficiale Spider Vault, avviso di aggiornamento multilingua (EN/IT/FR/ES/KO/ZH) e fix critico all'avvio che risolve la schermata bloccata su Loading.",
-    "fr": "Spider Vault v2.0.2 : nouvelle icône officielle Spider Vault, fenêtre de mise à jour multilingue (EN/IT/FR/ES/KO/ZH) et correctif critique résolvant l'écran bloqué sur le chargement.",
-    "es": "Spider Vault v2.0.2: nuevo icono oficial de Spider Vault, ventana de actualización multilingüe (EN/IT/FR/ES/KO/ZH) y corrección crítica que resuelve la pantalla de carga bloqueada.",
-    "ko": "Spider Vault v2.0.2: 새로운 공식 Spider Vault 앱 아이콘, 다국어 업데이트 안내(EN/IT/FR/ES/KO/ZH) 및 업데이트 후 로딩 화면 멈춤 문제 수정.",
-    "zh": "Spider Vault v2.0.2：全新官方 Spider Vault 应用图标、多语言更新弹窗（EN/IT/FR/ES/KO/ZH），以及修复更新后卡在加载界面的关键问题。"
+    "en": "Spider Vault v2.0.3: Critical fix restoring all button clicks and eliminating the loading crash (isolated background.js global scope from popup.js).",
+    "it": "Spider Vault v2.0.3: fix critico che ripristina tutti i pulsanti e risolve il blocco su Loading (isolato scope globale di background.js da popup.js).",
+    "fr": "Spider Vault v2.0.3 : correctif critique restaurant tous les boutons et supprimant le blocage au chargement (isolation de la portée globale de background.js).",
+    "es": "Spider Vault v2.0.3: corrección crítica que restaura todos los botones y elimina el bloqueo de carga (ámbito global de background.js aislado de popup.js).",
+    "ko": "Spider Vault v2.0.3: 모든 버튼 클릭 오류 및 로딩 멈춤 문제를 수정한 긴급 패치 (background.js 전역 스코프 분리).",
+    "zh": "Spider Vault v2.0.3：关键修复，恢复所有按钮点击并彻底解决卡在加载界面的问题（将 background.js 与 popup.js 全局作用域隔离）。"
   }
 }
